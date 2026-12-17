@@ -10,7 +10,7 @@ Founder of [CEOPRENEUR](https://ceopreneur.com/), where my current commercial fo
 
 ## Selected work
 
-- **[FightPass](https://fightpass.ch/)** — Systems architecture and implementation for event ticketing: seat allocation, payments, ticket delivery and admission.
+- **[FightSeats](https://fightpass.ch/)** — Systems architecture and implementation for event ticketing: seat allocation, payments, ticket delivery and admission.
 - **WoosaWorks** — Scrum Product Owner for a self-funded ERP used internally in an e-commerce business.
 - **Company OS** — An architecture in development that separates business rules and governance from software and AI execution.
 
